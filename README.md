@@ -73,7 +73,7 @@ No credit card required. Build AI apps for $0.
 | [AIML API](https://aimlapi.com) | 200+ models unified API | Free tier included | `apiKey` | [Docs](https://docs.aimlapi.com) |
 | [SambaNova](https://sambanova.ai) | Fast inference platform | Free tier available | `apiKey` | [Docs](https://docs.sambanova.ai) |
 | [Novita AI](https://novita.ai) | LLM and image APIs | $0.50 free credits | `apiKey` | [Docs](https://docs.novita.ai/guides/introduction) |
-| [Kado](https://kado.so) | OpenAI-compatible ad-supported LLM gateway (no training or selling/sharing data) | Permanent $0 free tier, per-user scaling limits, commercial use allowed, no CC | `apiKey` | [Docs](https://kado.so/docs) |
+| [Kado](https://kado.so) | OpenAI-compatible ad-supported LLM gateway (no training on conversations, data never sold) | Permanent $0 free tier, per-user scaling limits, commercial use allowed, no CC | `apiKey` | [Docs](https://kado.so/docs) |
 | [Hyperbolic](https://www.hyperbolic.ai) | Open-source model hosting | Free tier available | `apiKey` | [Docs](https://www.hyperbolic.ai/docs/overview/overview) |
 | [NVIDIA NIM](https://build.nvidia.com) | Hosted Llama, DeepSeek, Qwen, Nemotron and more, OpenAI-compatible | Free prototyping access via NVIDIA Developer Program, rate limited | `apiKey` | [Docs](https://docs.api.nvidia.com) |
 | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) | Serverless open-source LLMs, image and speech models | 10,000 Neurons/day free | `apiKey` | [Docs](https://developers.cloudflare.com/workers-ai/) |
