@@ -1,59 +1,36 @@
 <!--lint disable awesome-heading awesome-toc-->
 
+<h1 align="center">
+  <img src="assets/banner.svg" alt="Free AI APIs: 100+ free APIs in 15 categories" width="880">
+</h1>
+
 <div align="center">
 
-# Free AI APIs
+**A collective list of free AI APIs for developers. No credit card required.**
 
-**A collective list of free AI APIs for developers.**
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/OuterSpacee/free-ai-apis?style=flat&color=3FB950&label=stars) ![Last updated](https://img.shields.io/github/last-commit/OuterSpacee/free-ai-apis?style=flat&color=8B949E&label=last%20updated) ![APIs listed](https://img.shields.io/badge/APIs-100+-3FB950?style=flat)
 
-No credit card required. Build AI apps for $0.
+**[Browse the categories](#contents)** · **[Submit an API](../../issues/new)** · **[Contributing guide](CONTRIBUTING.md)**
 
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-![APIs Listed](https://img.shields.io/badge/APIs-100+-brightgreen)
-![Last Updated](https://img.shields.io/badge/updated-December_2026-blue)
-![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
-
-**[Submit an API](../../issues/new)** | **[Contributing Guide](CONTRIBUTING.md)**
-
-*If this saves you money, give it a star.*
+Auth column: `apiKey` free key &nbsp;·&nbsp; `None` no sign-up &nbsp;·&nbsp; `OAuth` account login
 
 </div>
 
----
-
 ## Contents
 
-- [LLM / Text Generation](#llm--text-generation)
-- [Image Generation](#image-generation)
-- [Speech-to-Text](#speech-to-text)
-- [Text-to-Speech](#text-to-speech)
-- [Embeddings](#embeddings)
-- [Image Recognition / Vision](#image-recognition--vision)
-- [Video Generation](#video-generation)
-- [Music / Audio Generation](#music--audio-generation)
-- [Translation](#translation)
-- [Summarization / Extraction](#summarization--extraction)
-- [Code Generation](#code-generation)
-- [Search / RAG](#search--rag)
-- [Moderation / Safety](#moderation--safety)
-- [Model Hosting / Inference](#model-hosting--inference)
-- [Multi-Modal Aggregators](#multi-modal-aggregators)
+| Area | Categories |
+|---|---|
+| **Text and code** | [LLM / Text Generation](#llm--text-generation) `17` · [Code Generation](#code-generation) `5` · [Summarization / Extraction](#summarization--extraction) `7` · [Translation](#translation) `5` · [Embeddings](#embeddings) `8` |
+| **Images and video** | [Image Generation](#image-generation) `7` · [Image Recognition / Vision](#image-recognition--vision) `6` · [Video Generation](#video-generation) `3` |
+| **Audio** | [Speech-to-Text](#speech-to-text) `7` · [Text-to-Speech](#text-to-speech) `8` · [Music / Audio Generation](#music--audio-generation) `4` |
+| **Platforms and safety** | [Search / RAG](#search--rag) `10` · [Model Hosting / Inference](#model-hosting--inference) `6` · [Multi-Modal Aggregators](#multi-modal-aggregators) `3` · [Moderation / Safety](#moderation--safety) `4` |
+
+If this saves you money, a star helps other people find it.
 
 ---
 
-## Legend
-
-| Column | Description |
-|--------|-------------|
-| **API** | Name and link to the API |
-| **Description** | What it does |
-| **Free Tier** | What you get for free |
-| **Auth** | Authentication method: `apiKey`, `OAuth`, `None` |
-| **Docs** | Link to API documentation |
-
----
-
-## LLM / Text Generation
+<a name="llm--text-generation"></a>
+<img src="assets/sections/llm--text-generation.svg" alt="LLM / Text Generation" width="100%">
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
@@ -75,9 +52,10 @@ No credit card required. Build AI apps for $0.
 | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) | Serverless open-source LLMs, image and speech models | 10,000 Neurons/day free | `apiKey` | [Docs](https://developers.cloudflare.com/workers-ai/) |
 | [Z.ai (Zhipu)](https://z.ai) | GLM models via API | GLM-4.7-Flash, GLM-4.5-Flash and GLM-4.6V-Flash are free | `apiKey` | [Docs](https://docs.z.ai) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
-## Image Generation
+<a name="image-generation"></a>
+<img src="assets/sections/image-generation.svg" alt="Image Generation" width="100%">
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
@@ -89,9 +67,10 @@ No credit card required. Build AI apps for $0.
 | [Clipdrop](https://clipdrop.co) | Image editing APIs | 100 calls/day | `apiKey` | [Docs](https://clipdrop.co/apis/docs) |
 | [Flux (via Replicate)](https://replicate.com/black-forest-labs/flux-schnell) | High-quality image gen | Included in Replicate free tier | `apiKey` | [Docs](https://replicate.com/docs) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
-## Speech-to-Text
+<a name="speech-to-text"></a>
+<img src="assets/sections/speech-to-text.svg" alt="Speech-to-Text" width="100%">
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
@@ -103,9 +82,10 @@ No credit card required. Build AI apps for $0.
 | [Vosk](https://alphacephei.com/vosk/) | Offline speech recognition | Unlimited (local) | `None` | [Docs](https://alphacephei.com/vosk/server) |
 | [SpeechBrain](https://speechbrain.github.io) | Open-source speech toolkit | Unlimited (local) | `None` | [Docs](https://speechbrain.github.io) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
-## Text-to-Speech
+<a name="text-to-speech"></a>
+<img src="assets/sections/text-to-speech.svg" alt="Text-to-Speech" width="100%">
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
@@ -118,9 +98,10 @@ No credit card required. Build AI apps for $0.
 | [Bark (Local)](https://github.com/suno-ai/bark) | Multilingual TTS | Unlimited (local) | `None` | [Docs](https://github.com/suno-ai/bark) |
 | [Unreal Speech](https://unrealspeech.com) | Text-to-speech API with natural voices | Free plan: 250K characters | `apiKey` | [Docs](https://docs.unrealspeech.com/reference/getting-started-with-our-api) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
-## Embeddings
+<a name="embeddings"></a>
+<img src="assets/sections/embeddings.svg" alt="Embeddings" width="100%">
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
@@ -133,9 +114,10 @@ No credit card required. Build AI apps for $0.
 | [Mixedbread](https://www.mixedbread.com) | Embeddings and rerankers | $5 one-time credits, no card | `apiKey` | [Docs](https://www.mixedbread.com/docs) |
 | [Ollama](https://ollama.com) | Local embedding models | Unlimited (local) | `None` | [Docs](https://github.com/ollama/ollama/blob/main/docs/api.md) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
-## Image Recognition / Vision
+<a name="image-recognition--vision"></a>
+<img src="assets/sections/image-recognition--vision.svg" alt="Image Recognition / Vision" width="100%">
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
@@ -146,9 +128,10 @@ No credit card required. Build AI apps for $0.
 | [Surya (Local)](https://github.com/datalab-to/surya) | OCR + layout detection | Unlimited (local) | `None` | [Docs](https://github.com/datalab-to/surya) |
 | [OCR.space](https://ocr.space/ocrapi) | OCR API for images and PDFs | 25,000 req/month, 500/day per IP | `apiKey` | [Docs](https://ocr.space/ocrapi) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
-## Video Generation
+<a name="video-generation"></a>
+<img src="assets/sections/video-generation.svg" alt="Video Generation" width="100%">
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
@@ -156,9 +139,10 @@ No credit card required. Build AI apps for $0.
 | [Replicate](https://replicate.com) | Video models (Wan, CogVideo) | $5 free credits | `apiKey` | [Docs](https://replicate.com/docs) |
 | [Hugging Face](https://huggingface.co) | Open-source video models | Pay-as-you-go credits (PRO includes $2/month) | `apiKey` | [Docs](https://huggingface.co/docs/api-inference) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
-## Music / Audio Generation
+<a name="music--audio-generation"></a>
+<img src="assets/sections/music--audio-generation.svg" alt="Music / Audio Generation" width="100%">
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
@@ -167,9 +151,10 @@ No credit card required. Build AI apps for $0.
 | [Replicate](https://replicate.com) | MusicGen, AudioGen | $5 free credits | `apiKey` | [Docs](https://replicate.com/docs) |
 | [AudioCraft (Local)](https://github.com/facebookresearch/audiocraft) | Meta's audio generation | Unlimited (local) | `None` | [Docs](https://github.com/facebookresearch/audiocraft) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
-## Translation
+<a name="translation"></a>
+<img src="assets/sections/translation.svg" alt="Translation" width="100%">
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
@@ -179,9 +164,10 @@ No credit card required. Build AI apps for $0.
 | [MyMemory](https://mymemory.translated.net) | Translation memory API | 5,000 words/day | `None` | [Docs](https://mymemory.translated.net/doc/) |
 | [Lingva](https://lingva.ml) | Google Translate alternative | Unlimited (no tracking) | `None` | [Docs](https://github.com/thedaviddelta/lingva-translate) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
-## Summarization / Extraction
+<a name="summarization--extraction"></a>
+<img src="assets/sections/summarization--extraction.svg" alt="Summarization / Extraction" width="100%">
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
@@ -193,9 +179,10 @@ No credit card required. Build AI apps for $0.
 | [LlamaParse](https://www.llamaindex.ai/llamaparse) | Document parsing for LLMs | 10K credits/month | `apiKey` | [Docs](https://docs.cloud.llamaindex.ai) |
 | [Jina Reader](https://jina.ai/reader/) | Convert any URL to LLM-ready text | Free without a key (20 req/min); higher limits with a free key | `None` | [Docs](https://jina.ai/reader/) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
-## Code Generation
+<a name="code-generation"></a>
+<img src="assets/sections/code-generation.svg" alt="Code Generation" width="100%">
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
@@ -205,9 +192,10 @@ No credit card required. Build AI apps for $0.
 | [Hugging Face](https://huggingface.co) | StarCoder, CodeLlama | Pay-as-you-go credits (PRO includes $2/month) | `apiKey` | [Docs](https://huggingface.co/docs/api-inference) |
 | [Tabby (Local)](https://github.com/TabbyML/tabby) | Self-hosted code assist | Unlimited (local) | `None` | [Docs](https://www.tabbyml.com) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
-## Search / RAG
+<a name="search--rag"></a>
+<img src="assets/sections/search--rag.svg" alt="Search / RAG" width="100%">
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
@@ -222,9 +210,10 @@ No credit card required. Build AI apps for $0.
 | [Supabase](https://supabase.com) | Postgres with pgvector for embeddings | Free plan: 500 MB DB, 2 projects | `apiKey` | [Docs](https://supabase.com/docs/guides/ai) |
 | [SearXNG (Local)](https://github.com/searxng/searxng) | Self-hosted metasearch | Unlimited (local) | `None` | [Docs](https://docs.searxng.org) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
-## Moderation / Safety
+<a name="moderation--safety"></a>
+<img src="assets/sections/moderation--safety.svg" alt="Moderation / Safety" width="100%">
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
@@ -233,9 +222,10 @@ No credit card required. Build AI apps for $0.
 | [Hugging Face](https://huggingface.co) | Toxicity/sentiment models | Pay-as-you-go credits (PRO includes $2/month) | `apiKey` | [Docs](https://huggingface.co/docs/api-inference) |
 | [LLM Guard (Local)](https://github.com/protectai/llm-guard) | LLM input/output security | Unlimited (local) | `None` | [Docs](https://protectai.github.io/llm-guard/) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
-## Model Hosting / Inference
+<a name="model-hosting--inference"></a>
+<img src="assets/sections/model-hosting--inference.svg" alt="Model Hosting / Inference" width="100%">
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
@@ -246,9 +236,10 @@ No credit card required. Build AI apps for $0.
 | [Modal](https://modal.com) | Serverless GPU compute for inference | $30 free compute/month | `apiKey` | [Docs](https://modal.com/docs) |
 | [Lightning AI](https://lightning.ai) | GPU-powered dev studios | 22 free GPU hours | `OAuth` | [Docs](https://lightning.ai/docs) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
-## Multi-Modal Aggregators
+<a name="multi-modal-aggregators"></a>
+<img src="assets/sections/multi-modal-aggregators.svg" alt="Multi-Modal Aggregators" width="100%">
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
@@ -256,7 +247,7 @@ No credit card required. Build AI apps for $0.
 | [LiteLLM](https://github.com/BerriAI/litellm) | Unified proxy for all providers | Unlimited (self-hosted) | `None` | [Docs](https://docs.litellm.ai) |
 | [Puter](https://puter.com) | Free AI in browser | Free, no signup | `None` | [Docs](https://developer.puter.com) |
 
-<div align="right"><a href="#contents">Back to top</a></div>
+<p align="right"><a href="#contents">Back to top</a></p>
 
 ---
 
@@ -270,19 +261,11 @@ Found a free API we missed? See [CONTRIBUTING.md](CONTRIBUTING.md) for how to ad
 
 ---
 
-<div align="center">
-
-**If this saves you money, give it a star.**
-
-</div>
-
----
-
 ## Also By OuterSpacee
 
 | Project | Description |
 |---------|-------------|
-| [Awesome AI Tools](https://github.com/OuterSpacee/awesome-ai-tools) | 200+ AI tools across 22 categories |
+| [Awesome AI Tools](https://github.com/OuterSpacee/awesome-ai-tools) | 280+ AI tools in 22 categories |
 | [Build Your Own AI](https://github.com/OuterSpacee/build-your-own-ai) | 150+ tutorials for building AI projects from scratch |
 | [AI Engineering Handbook](https://github.com/OuterSpacee/ai-engineering-handbook) | Everything you need to build production AI apps |
 | [aimsg](https://github.com/OuterSpacee/aimsg) | AI-powered git commit messages — free with Ollama |

@@ -23,3 +23,8 @@
 ## Categories
 
 If an API doesn't fit existing categories, propose a new one with at least 3 APIs.
+
+## Counts and banners
+
+The API counts and the section banners are drawn by `python scripts/build.py`. You don't have to run it
+yourself; it is run after a pull request is merged.
