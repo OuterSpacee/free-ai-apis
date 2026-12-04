@@ -10,7 +10,7 @@ No credit card required. Build AI apps for $0.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 ![APIs Listed](https://img.shields.io/badge/APIs-100+-brightgreen)
-![Last Updated](https://img.shields.io/badge/updated-October_2026-blue)
+![Last Updated](https://img.shields.io/badge/updated-December_2026-blue)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
 
 **[Submit an API](../../issues/new)** | **[Contributing Guide](CONTRIBUTING.md)**
@@ -59,21 +59,17 @@ No credit card required. Build AI apps for $0.
 |-----|-------------|-----------|------|------|
 | [Google AI Studio](https://aistudio.google.com) | Gemini models via Gemini API | Free tier, limits vary by model (see AI Studio) | `apiKey` | [Docs](https://ai.google.dev/gemini-api/docs) |
 | [Groq](https://groq.com) | Ultra-fast inference (Llama, Mixtral) | Free plan, e.g. gpt-oss-120b: 30 req/min, 1K req/day | `apiKey` | [Docs](https://console.groq.com/docs) |
-| [Cerebras](https://cerebras.ai) | Fastest inference available | Free tier: 1M tokens/day per model, 5 req/min | `apiKey` | [Docs](https://docs.cerebras.ai) |
 | [OpenRouter](https://openrouter.ai) | 100+ models, some free | `:free` models: 20 req/min, 50 req/day (1,000 with $10+ credits) | `apiKey` | [Docs](https://openrouter.ai/docs) |
 | [Hugging Face](https://huggingface.co) | 500K+ open-source models | Pay-as-you-go credits (PRO includes $2/month) | `apiKey` | [Docs](https://huggingface.co/docs/api-inference) |
-| [Mistral AI](https://mistral.ai) | Mistral/Mixtral models | Daily free token quota | `apiKey` | [Docs](https://docs.mistral.ai) |
 | [Cohere](https://cohere.com) | Command R models | Trial keys: 1,000 calls/month, 20 req/min | `apiKey` | [Docs](https://docs.cohere.com) |
-| [Together AI](https://together.ai) | 100+ open-source models | $5 free credits | `apiKey` | [Docs](https://docs.together.ai) |
 | [Fireworks AI](https://fireworks.ai) | Fast open-source inference | $1 free credits | `apiKey` | [Docs](https://docs.fireworks.ai) |
 | [DeepInfra](https://deepinfra.com) | Serverless model inference | Free credits on signup | `apiKey` | [Docs](https://docs.deepinfra.com) |
 | [Ollama](https://ollama.com) | Run LLMs locally | Unlimited (local) | `None` | [Docs](https://github.com/ollama/ollama/blob/main/docs/api.md) |
 | [LM Studio](https://lmstudio.ai) | Local model server | Unlimited (local) | `None` | [Docs](https://lmstudio.ai/docs) |
 | [Puter](https://puter.com) | Free LLM API in browser | Free, no signup | `None` | [Docs](https://developer.puter.com/tutorials/free-llm-api/) |
-| [AIML API](https://aimlapi.com) | 200+ models unified API | Free tier included | `apiKey` | [Docs](https://docs.aimlapi.com) |
-| [SambaNova](https://sambanova.ai) | Fast inference platform | Free tier available | `apiKey` | [Docs](https://docs.sambanova.ai) |
+| [SambaNova](https://sambanova.ai) | Fast inference platform | Free tier without a payment method (rate limited per model, see docs) | `apiKey` | [Docs](https://docs.sambanova.ai) |
 | [Novita AI](https://novita.ai) | LLM and image APIs | $0.50 free credits | `apiKey` | [Docs](https://docs.novita.ai/guides/introduction) |
-| [Kado](https://kado.so) | OpenAI-compatible ad-supported LLM gateway (no training on conversations, data never sold) | Permanent $0 free tier, per-user scaling limits, commercial use allowed, no CC | `apiKey` | [Docs](https://kado.so/docs) |
+| [Kado](https://kado.so) | OpenAI-compatible, ad-supported LLM gateway for consumer apps (needs an end-user ID per request) | $0 tier, no card: per-user daily limits, ads shown to your users | `apiKey` | [Docs](https://kado.so/docs) |
 | [Hyperbolic](https://www.hyperbolic.ai) | Open-source model hosting | Free tier available | `apiKey` | [Docs](https://www.hyperbolic.ai/docs/overview/overview) |
 | [NVIDIA NIM](https://build.nvidia.com) | Hosted Llama, DeepSeek, Qwen, Nemotron and more, OpenAI-compatible | Free prototyping access via NVIDIA Developer Program, rate limited | `apiKey` | [Docs](https://docs.api.nvidia.com) |
 | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) | Serverless open-source LLMs, image and speech models | 10,000 Neurons/day free | `apiKey` | [Docs](https://developers.cloudflare.com/workers-ai/) |
@@ -85,14 +81,13 @@ No credit card required. Build AI apps for $0.
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
-| [Stability AI](https://stability.ai) | Stable Diffusion models | 25 free credits/month | `apiKey` | [Docs](https://docs.stability.ai) |
+| [Stability AI](https://stability.ai) | Stable Diffusion models | 25 free credits for new accounts | `apiKey` | [Docs](https://docs.stability.ai) |
 | [Replicate](https://replicate.com) | Run any ML model | $5 free credits (no CC) | `apiKey` | [Docs](https://replicate.com/docs) |
 | [Leonardo AI](https://leonardo.ai) | Image generation + editing | 150 tokens/day | `apiKey` | [Docs](https://docs.leonardo.ai) |
 | [Hugging Face](https://huggingface.co) | Stable Diffusion via API | Pay-as-you-go credits (PRO includes $2/month) | `apiKey` | [Docs](https://huggingface.co/docs/api-inference) |
 | [Pollinations](https://pollinations.ai) | Free image generation | Unlimited, no auth | `None` | [Docs](https://github.com/pollinations/pollinations) |
 | [Clipdrop](https://clipdrop.co) | Image editing APIs | 100 calls/day | `apiKey` | [Docs](https://clipdrop.co/apis/docs) |
 | [Flux (via Replicate)](https://replicate.com/black-forest-labs/flux-schnell) | High-quality image gen | Included in Replicate free tier | `apiKey` | [Docs](https://replicate.com/docs) |
-| [Together AI](https://together.ai) | FLUX, SD models | Included in free credits | `apiKey` | [Docs](https://docs.together.ai) |
 
 <div align="right"><a href="#contents">Back to top</a></div>
 
@@ -121,7 +116,7 @@ No credit card required. Build AI apps for $0.
 | [Coqui TTS (Local)](https://github.com/coqui-ai/TTS) | Open-source TTS | Unlimited (local) | `None` | [Docs](https://docs.coqui.ai/en/latest/) |
 | [Piper (Local)](https://github.com/OHF-Voice/piper1-gpl) | Fast local TTS | Unlimited (local) | `None` | [Docs](https://github.com/OHF-Voice/piper1-gpl) |
 | [Bark (Local)](https://github.com/suno-ai/bark) | Multilingual TTS | Unlimited (local) | `None` | [Docs](https://github.com/suno-ai/bark) |
-| [Unreal Speech](https://unrealspeech.com) | Natural-sounding AI voices | 250K characters/month | `apiKey` | [Docs](https://docs.unrealspeech.com/reference/getting-started-with-our-api) |
+| [Unreal Speech](https://unrealspeech.com) | Text-to-speech API with natural voices | Free plan: 250K characters | `apiKey` | [Docs](https://docs.unrealspeech.com/reference/getting-started-with-our-api) |
 
 <div align="right"><a href="#contents">Back to top</a></div>
 
@@ -146,7 +141,6 @@ No credit card required. Build AI apps for $0.
 |-----|-------------|-----------|------|------|
 | [Google Cloud Vision](https://cloud.google.com/vision) | Object detection, OCR | 1,000 units/month | `apiKey` | [Docs](https://docs.cloud.google.com/vision/docs) |
 | [Google AI Studio](https://aistudio.google.com) | Gemini vision (multimodal) | Included in free tier | `apiKey` | [Docs](https://ai.google.dev/gemini-api/docs) |
-| [Clarifai](https://clarifai.com) | Image/video recognition | 1,000 ops/month | `apiKey` | [Docs](https://docs.clarifai.com) |
 | [Roboflow](https://roboflow.com) | Custom vision models | 1,000 inferences/month | `apiKey` | [Docs](https://docs.roboflow.com) |
 | [Hugging Face](https://huggingface.co) | Vision transformers | Pay-as-you-go credits (PRO includes $2/month) | `apiKey` | [Docs](https://huggingface.co/docs/api-inference) |
 | [Surya (Local)](https://github.com/datalab-to/surya) | OCR + layout detection | Unlimited (local) | `None` | [Docs](https://github.com/datalab-to/surya) |
@@ -197,6 +191,7 @@ No credit card required. Build AI apps for $0.
 | [Diffbot](https://diffbot.com) | Structured data extraction | 10K pages free trial | `apiKey` | [Docs](https://www.diffbot.com/docs/) |
 | [Unstructured](https://unstructured.io) | Document parsing | Free API tier | `apiKey` | [Docs](https://docs.unstructured.io) |
 | [LlamaParse](https://www.llamaindex.ai/llamaparse) | Document parsing for LLMs | 10K credits/month | `apiKey` | [Docs](https://docs.cloud.llamaindex.ai) |
+| [Jina Reader](https://jina.ai/reader/) | Convert any URL to LLM-ready text | Free without a key (20 req/min); higher limits with a free key | `None` | [Docs](https://jina.ai/reader/) |
 
 <div align="right"><a href="#contents">Back to top</a></div>
 
@@ -219,8 +214,9 @@ No credit card required. Build AI apps for $0.
 | [Tavily](https://tavily.com) | Search API for AI agents | 1,000 searches/month | `apiKey` | [Docs](https://docs.tavily.com) |
 | [Exa](https://exa.ai) | AI-native search API | $10 free credits/month (~2,500 Lite searches) | `apiKey` | [Docs](https://exa.ai/docs) |
 | [Brave Search API](https://brave.com/search/api/) | Privacy-focused search | $5 free credits/month (~1,000 queries); card required for verification | `apiKey` | [Docs](https://api.search.brave.com/app/documentation/) |
-| [SerpApi](https://serpapi.com) | Search engine results | 100 searches/month | `apiKey` | [Docs](https://serpapi.com/search-api) |
+| [SerpApi](https://serpapi.com) | Search engine results | 250 searches/month | `apiKey` | [Docs](https://serpapi.com/search-api) |
 | [Pinecone](https://www.pinecone.io) | Managed vector database + hosted embeddings | Starter plan: 2 GB storage, 5M embedding tokens/month | `apiKey` | [Docs](https://docs.pinecone.io) |
+| [Upstash Vector](https://upstash.com/vector) | Serverless vector database with built-in embeddings | Free plan: 10K queries/updates per day, 1 GB data | `apiKey` | [Docs](https://upstash.com/docs/vector) |
 | [Qdrant Cloud](https://qdrant.tech/cloud/) | Managed vector database | Free cluster: 1 GB RAM, 4 GB disk | `apiKey` | [Docs](https://qdrant.tech/documentation/) |
 | [Supabase](https://supabase.com) | Postgres with pgvector for embeddings | Free plan: 500 MB DB, 2 projects | `apiKey` | [Docs](https://supabase.com/docs/guides/ai) |
 | [SearXNG (Local)](https://github.com/searxng/searxng) | Self-hosted metasearch | Unlimited (local) | `None` | [Docs](https://docs.searxng.org) |
@@ -232,7 +228,7 @@ No credit card required. Build AI apps for $0.
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
 | [OpenAI Moderation](https://platform.openai.com) | Content moderation | Free (unlimited) | `apiKey` | [Docs](https://developers.openai.com/api/docs/guides/moderation) |
-| [Perspective API](https://perspectiveapi.com) | Toxicity detection (Google) | Free (rate limited) | `apiKey` | [Docs](https://developers.perspectiveapi.com) |
+| [Sightengine](https://sightengine.com) | Image, video and text moderation | 2,000 operations/month (500/day) | `apiKey` | [Docs](https://sightengine.com/docs) |
 | [Hugging Face](https://huggingface.co) | Toxicity/sentiment models | Pay-as-you-go credits (PRO includes $2/month) | `apiKey` | [Docs](https://huggingface.co/docs/api-inference) |
 | [LLM Guard (Local)](https://github.com/protectai/llm-guard) | LLM input/output security | Unlimited (local) | `None` | [Docs](https://protectai.github.io/llm-guard/) |
 
@@ -289,3 +285,7 @@ Found a free API we missed? See [CONTRIBUTING.md](CONTRIBUTING.md) for how to ad
 | [Build Your Own AI](https://github.com/OuterSpacee/build-your-own-ai) | 150+ tutorials for building AI projects from scratch |
 | [AI Engineering Handbook](https://github.com/OuterSpacee/ai-engineering-handbook) | Everything you need to build production AI apps |
 | [aimsg](https://github.com/OuterSpacee/aimsg) | AI-powered git commit messages — free with Ollama |
+| [claykit](https://github.com/OuterSpacee/claykit) | Headless 3D modeling for AI agents: one small binary, STL/STEP/GLB export, MCP server |
+| [tinyeda](https://github.com/OuterSpacee/tinyeda) | Circuit script to checked schematic, routed board and Gerbers, for AI agents |
+| [tinyoffice](https://github.com/OuterSpacee/tinyoffice) | Read, create, edit and render Word, Excel and PowerPoint files without an office suite |
+| [mathreel](https://github.com/OuterSpacee/mathreel) | Math explainer animations from a short script: TeX, plots, GIF/MP4 |
