@@ -217,6 +217,7 @@ No credit card required. Build AI apps for $0.
 | [SerpApi](https://serpapi.com) | Search engine results | 250 searches/month | `apiKey` | [Docs](https://serpapi.com/search-api) |
 | [Pinecone](https://www.pinecone.io) | Managed vector database + hosted embeddings | Starter plan: 2 GB storage, 5M embedding tokens/month | `apiKey` | [Docs](https://docs.pinecone.io) |
 | [Upstash Vector](https://upstash.com/vector) | Serverless vector database with built-in embeddings | Free plan: 10K queries/updates per day, 1 GB data | `apiKey` | [Docs](https://upstash.com/docs/vector) |
+| [Weaviate Cloud](https://weaviate.io/pricing) | Managed vector database | Free plan, no card: one shared cluster with object and storage limits | `apiKey` | [Docs](https://docs.weaviate.io) |
 | [Qdrant Cloud](https://qdrant.tech/cloud/) | Managed vector database | Free cluster: 1 GB RAM, 4 GB disk | `apiKey` | [Docs](https://qdrant.tech/documentation/) |
 | [Supabase](https://supabase.com) | Postgres with pgvector for embeddings | Free plan: 500 MB DB, 2 projects | `apiKey` | [Docs](https://supabase.com/docs/guides/ai) |
 | [SearXNG (Local)](https://github.com/searxng/searxng) | Self-hosted metasearch | Unlimited (local) | `None` | [Docs](https://docs.searxng.org) |
