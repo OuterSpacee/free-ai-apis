@@ -1,0 +1,40 @@
+name: Build README
+
+# Runs scripts/build.py after every change to the list, so merged submissions get the drawn
+# access icons and every count and banner stays right without anyone running it by hand.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - scripts/build.py
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-readme
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Rebuild icons, banners and counts
+        run: python3 scripts/build.py
+      - name: Commit what changed
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Nothing to rebuild."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets
+          git commit -m "Rebuild icons, banners and counts"
+          git push || (git pull --rebase && git push)
