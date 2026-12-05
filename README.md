@@ -155,7 +155,7 @@ If this saves you money, a star helps other people find it.
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
-| [DeepL](https://deepl.com) | High-quality translation | 500K chars/month | `apiKey` | [Docs](https://developers.deepl.com/docs/getting-started/quickstart) |
+| [DeepL](https://deepl.com) | High-quality translation | 1M characters once on the Developer plan, no card (the 500K/month Free plan is closed to new accounts) | `apiKey` | [Docs](https://developers.deepl.com/docs/getting-started/quickstart) |
 | [Google Translate](https://cloud.google.com/translate) | Google's translation | 500K chars/month | `apiKey` | [Docs](https://docs.cloud.google.com/translate/docs) |
 | [LibreTranslate](https://libretranslate.com) | Open-source translation | Free API (rate limited) | `None` | [Docs](https://github.com/LibreTranslate/LibreTranslate) |
 | [MyMemory](https://mymemory.translated.net) | Translation memory API | 5,000 words/day | `None` | [Docs](https://mymemory.translated.net/doc/) |
