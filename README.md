@@ -20,10 +20,10 @@ Auth column: `apiKey` free key &nbsp;·&nbsp; `None` no sign-up &nbsp;·&nbsp; `
 
 | Area | Categories |
 |---|---|
-| **Text and code** | [LLM / Text Generation](#llm--text-generation) `17` · [Code Generation](#code-generation) `5` · [Summarization / Extraction](#summarization--extraction) `7` · [Translation](#translation) `5` · [Embeddings](#embeddings) `8` |
-| **Images and video** | [Image Generation](#image-generation) `7` · [Image Recognition / Vision](#image-recognition--vision) `6` · [Video Generation](#video-generation) `3` |
-| **Audio** | [Speech-to-Text](#speech-to-text) `7` · [Text-to-Speech](#text-to-speech) `8` · [Music / Audio Generation](#music--audio-generation) `4` |
-| **Platforms and safety** | [Search / RAG](#search--rag) `10` · [Model Hosting / Inference](#model-hosting--inference) `6` · [Multi-Modal Aggregators](#multi-modal-aggregators) `3` · [Moderation / Safety](#moderation--safety) `4` |
+| **Text and code** | [LLM / Text Generation](#llm--text-generation) `16` · [Code Generation](#code-generation) `5` · [Summarization / Extraction](#summarization--extraction) `7` · [Translation](#translation) `5` · [Embeddings](#embeddings) `8` |
+| **Images and video** | [Image Generation](#image-generation) `5` · [Image Recognition / Vision](#image-recognition--vision) `6` · [Video Generation](#video-generation) `2` |
+| **Audio** | [Speech-to-Text](#speech-to-text) `9` · [Text-to-Speech](#text-to-speech) `8` · [Music / Audio Generation](#music--audio-generation) `3` |
+| **Platforms and safety** | [Search / RAG](#search--rag) `13` · [Model Hosting / Inference](#model-hosting--inference) `6` · [Multi-Modal Aggregators](#multi-modal-aggregators) `3` · [Moderation / Safety](#moderation--safety) `4` |
 
 If this saves you money, a star helps other people find it.
 
@@ -43,11 +43,10 @@ If this saves you money, a star helps other people find it.
 | [DeepInfra](https://deepinfra.com) | Serverless model inference | Free credits on signup | `apiKey` | [Docs](https://docs.deepinfra.com) |
 | [Ollama](https://ollama.com) | Run LLMs locally | Unlimited (local) | `None` | [Docs](https://github.com/ollama/ollama/blob/main/docs/api.md) |
 | [LM Studio](https://lmstudio.ai) | Local model server | Unlimited (local) | `None` | [Docs](https://lmstudio.ai/docs) |
-| [Puter](https://puter.com) | Free LLM API in browser | Free, no signup | `None` | [Docs](https://developer.puter.com/tutorials/free-llm-api/) |
+| [Puter](https://puter.com) | Free LLM API in browser | Free for developers, no API key; each user signs in with a Puter account (free monthly allowance) | `None` | [Docs](https://developer.puter.com/tutorials/free-llm-api/) |
 | [SambaNova](https://sambanova.ai) | Fast inference platform | Free tier without a payment method (rate limited per model, see docs) | `apiKey` | [Docs](https://docs.sambanova.ai) |
 | [Novita AI](https://novita.ai) | LLM and image APIs | $0.50 free credits | `apiKey` | [Docs](https://docs.novita.ai/guides/introduction) |
 | [Kado](https://kado.so) | OpenAI-compatible, ad-supported LLM gateway for consumer apps (needs an end-user ID per request) | $0 tier, no card: per-user daily limits, ads shown to your users | `apiKey` | [Docs](https://kado.so/docs) |
-| [Hyperbolic](https://www.hyperbolic.ai) | Open-source model hosting | Free tier available | `apiKey` | [Docs](https://www.hyperbolic.ai/docs/overview/overview) |
 | [NVIDIA NIM](https://build.nvidia.com) | Hosted Llama, DeepSeek, Qwen, Nemotron and more, OpenAI-compatible | Free prototyping access via NVIDIA Developer Program, rate limited | `apiKey` | [Docs](https://docs.api.nvidia.com) |
 | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) | Serverless open-source LLMs, image and speech models | 10,000 Neurons/day free | `apiKey` | [Docs](https://developers.cloudflare.com/workers-ai/) |
 | [Z.ai (Zhipu)](https://z.ai) | GLM models via API | GLM-4.7-Flash, GLM-4.5-Flash and GLM-4.6V-Flash are free | `apiKey` | [Docs](https://docs.z.ai) |
@@ -60,12 +59,10 @@ If this saves you money, a star helps other people find it.
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
 | [Stability AI](https://stability.ai) | Stable Diffusion models | 25 free credits for new accounts | `apiKey` | [Docs](https://docs.stability.ai) |
-| [Replicate](https://replicate.com) | Run any ML model | $5 free credits (no CC) | `apiKey` | [Docs](https://replicate.com/docs) |
 | [Leonardo AI](https://leonardo.ai) | Image generation + editing | 150 tokens/day | `apiKey` | [Docs](https://docs.leonardo.ai) |
 | [Hugging Face](https://huggingface.co) | Stable Diffusion via API | Pay-as-you-go credits (PRO includes $2/month) | `apiKey` | [Docs](https://huggingface.co/docs/api-inference) |
-| [Pollinations](https://pollinations.ai) | Free image generation | Unlimited, no auth | `None` | [Docs](https://github.com/pollinations/pollinations) |
+| [Pollinations](https://pollinations.ai) | Image and text generation | API key required; some models free, others need paid Pollen | `apiKey` | [Docs](https://github.com/pollinations/pollinations) |
 | [Clipdrop](https://clipdrop.co) | Image editing APIs | 100 calls/day | `apiKey` | [Docs](https://clipdrop.co/apis/docs) |
-| [Flux (via Replicate)](https://replicate.com/black-forest-labs/flux-schnell) | High-quality image gen | Included in Replicate free tier | `apiKey` | [Docs](https://replicate.com/docs) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
@@ -81,6 +78,8 @@ If this saves you money, a star helps other people find it.
 | [Whisper (Local)](https://github.com/openai/whisper) | Self-hosted Whisper | Unlimited (local) | `None` | [Docs](https://github.com/openai/whisper) |
 | [Vosk](https://alphacephei.com/vosk/) | Offline speech recognition | Unlimited (local) | `None` | [Docs](https://alphacephei.com/vosk/server) |
 | [SpeechBrain](https://speechbrain.github.io) | Open-source speech toolkit | Unlimited (local) | `None` | [Docs](https://speechbrain.github.io) |
+| [Speechmatics](https://www.speechmatics.com) | Transcription in 55+ languages | $100 free credits on signup | `apiKey` | [Docs](https://docs.speechmatics.com) |
+| [Gladia](https://www.gladia.io) | Async and real-time transcription | €50 free credits for new accounts, valid one year | `apiKey` | [Docs](https://docs.gladia.io) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
@@ -136,7 +135,6 @@ If this saves you money, a star helps other people find it.
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
 | [Kling AI](https://kling.ai) | High-quality video gen | Free daily credits | `apiKey` | [Docs](https://kling.ai/dev) |
-| [Replicate](https://replicate.com) | Video models (Wan, CogVideo) | $5 free credits | `apiKey` | [Docs](https://replicate.com/docs) |
 | [Hugging Face](https://huggingface.co) | Open-source video models | Pay-as-you-go credits (PRO includes $2/month) | `apiKey` | [Docs](https://huggingface.co/docs/api-inference) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
@@ -148,7 +146,6 @@ If this saves you money, a star helps other people find it.
 |-----|-------------|-----------|------|------|
 | [Suno](https://suno.com) | Full song generation | 5 songs/day | `OAuth` | [Docs](https://suno.com) |
 | [Udio](https://udio.com) | AI music generation | Limited free credits | `OAuth` | [Docs](https://udio.com) |
-| [Replicate](https://replicate.com) | MusicGen, AudioGen | $5 free credits | `apiKey` | [Docs](https://replicate.com/docs) |
 | [AudioCraft (Local)](https://github.com/facebookresearch/audiocraft) | Meta's audio generation | Unlimited (local) | `None` | [Docs](https://github.com/facebookresearch/audiocraft) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
@@ -209,6 +206,9 @@ If this saves you money, a star helps other people find it.
 | [Qdrant Cloud](https://qdrant.tech/cloud/) | Managed vector database | Free cluster: 1 GB RAM, 4 GB disk | `apiKey` | [Docs](https://qdrant.tech/documentation/) |
 | [Supabase](https://supabase.com) | Postgres with pgvector for embeddings | Free plan: 500 MB DB, 2 projects | `apiKey` | [Docs](https://supabase.com/docs/guides/ai) |
 | [SearXNG (Local)](https://github.com/searxng/searxng) | Self-hosted metasearch | Unlimited (local) | `None` | [Docs](https://docs.searxng.org) |
+| [Serper](https://serper.dev) | Google search results API | 2,500 free queries once, no card | `apiKey` | [Docs](https://serper.dev/playground) |
+| [LangSearch](https://langsearch.com) | Web search API for AI agents | Free plan with all features, daily token allowance | `apiKey` | [Docs](https://docs.langsearch.com) |
+| [Linkup](https://www.linkup.so) | Web search and page fetch API for AI | 4,000 free queries | `apiKey` | [Docs](https://docs.linkup.so) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
@@ -230,7 +230,7 @@ If this saves you money, a star helps other people find it.
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
 | [Hugging Face Spaces](https://huggingface.co/spaces) | Host ML apps (Gradio/Streamlit) | Free CPU instances | `None` | [Docs](https://huggingface.co/docs/hub/spaces) |
-| [Replicate](https://replicate.com) | Run any model via API | $5 free credits | `apiKey` | [Docs](https://replicate.com/docs) |
+| [Replicate](https://replicate.com) | Run any model via API | Select models free to try; billing required after a short trial | `apiKey` | [Docs](https://replicate.com/docs) |
 | [Google Colab](https://colab.research.google.com) | Free GPU notebooks | Free T4 GPU | `OAuth` | [Docs](https://colab.research.google.com) |
 | [Kaggle Notebooks](https://kaggle.com) | Free GPU notebooks | 30h GPU/week | `OAuth` | [Docs](https://www.kaggle.com/docs) |
 | [Modal](https://modal.com) | Serverless GPU compute for inference | $30 free compute/month | `apiKey` | [Docs](https://modal.com/docs) |
@@ -245,7 +245,7 @@ If this saves you money, a star helps other people find it.
 |-----|-------------|-----------|------|------|
 | [OpenRouter](https://openrouter.ai) | Unified API for 100+ models | Free models available | `apiKey` | [Docs](https://openrouter.ai/docs) |
 | [LiteLLM](https://github.com/BerriAI/litellm) | Unified proxy for all providers | Unlimited (self-hosted) | `None` | [Docs](https://docs.litellm.ai) |
-| [Puter](https://puter.com) | Free AI in browser | Free, no signup | `None` | [Docs](https://developer.puter.com) |
+| [Puter](https://puter.com) | Free AI in browser | Free for developers, no API key; each user signs in with a Puter account (free monthly allowance) | `None` | [Docs](https://developer.puter.com) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
