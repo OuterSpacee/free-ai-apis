@@ -121,7 +121,7 @@ If this saves you money, a star helps other people find it.
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
-| [AssetFeed OCR](https://assetfeed.com/models/ocr?utm_source=outerspacee-free-ai-apis&utm_medium=listing) | OCR for images, including non-Latin scripts | Free accounts get 100 credits a month | `apiKey` | [Docs](https://assetfeed.com/models/ocr/api?utm_source=outerspacee-free-ai-apis&utm_medium=listing) |
+| [AssetFeed OCR](https://assetfeed.com/models/ocr?utm_source=outerspacee-free-ai-apis&utm_medium=listing) | OCR for images: returns the text in the images | Free accounts get 100 credits a month | `apiKey` | [Docs](https://assetfeed.com/models/ocr/api?utm_source=outerspacee-free-ai-apis&utm_medium=listing) |
 | [Google Cloud Vision](https://cloud.google.com/vision) | Object detection, OCR | 1,000 units/month | `apiKey` | [Docs](https://docs.cloud.google.com/vision/docs) |
 | [Google AI Studio](https://aistudio.google.com) | Gemini vision (multimodal) | Included in free tier | `apiKey` | [Docs](https://ai.google.dev/gemini-api/docs) |
 | [Roboflow](https://roboflow.com) | Custom vision models | 1,000 inferences/month | `apiKey` | [Docs](https://docs.roboflow.com) |
