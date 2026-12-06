@@ -104,6 +104,7 @@ If this saves you money, a star helps other people find it.
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
+| [AssetFeed](https://assetfeed.com/models/embeddings?utm_source=outerspacee-free-ai-apis&utm_medium=listing) | Text embeddings, 768, 512 or 256 dimensions | Free accounts get 100 credits a month | `apiKey` | [Docs](https://assetfeed.com/models/embeddings/api?utm_source=outerspacee-free-ai-apis&utm_medium=listing) |
 | [Google AI Studio](https://aistudio.google.com) | Gemini embeddings | Included in free tier | `apiKey` | [Docs](https://ai.google.dev/gemini-api/docs/embeddings) |
 | [Voyage AI](https://voyageai.com) | High-quality embeddings | 200M free tokens (current models) | `apiKey` | [Docs](https://docs.voyageai.com) |
 | [Cohere](https://cohere.com) | Embed v4 (multilingual) | Rate-limited free tier | `apiKey` | [Docs](https://docs.cohere.com/reference/embed) |
@@ -120,6 +121,7 @@ If this saves you money, a star helps other people find it.
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
+| [AssetFeed OCR](https://assetfeed.com/models/ocr?utm_source=outerspacee-free-ai-apis&utm_medium=listing) | OCR for images, including non-Latin scripts | Free accounts get 100 credits a month | `apiKey` | [Docs](https://assetfeed.com/models/ocr/api?utm_source=outerspacee-free-ai-apis&utm_medium=listing) |
 | [Google Cloud Vision](https://cloud.google.com/vision) | Object detection, OCR | 1,000 units/month | `apiKey` | [Docs](https://docs.cloud.google.com/vision/docs) |
 | [Google AI Studio](https://aistudio.google.com) | Gemini vision (multimodal) | Included in free tier | `apiKey` | [Docs](https://ai.google.dev/gemini-api/docs) |
 | [Roboflow](https://roboflow.com) | Custom vision models | 1,000 inferences/month | `apiKey` | [Docs](https://docs.roboflow.com) |
@@ -196,6 +198,7 @@ If this saves you money, a star helps other people find it.
 
 | API | Description | Free Tier | Auth | Docs |
 |-----|-------------|-----------|------|------|
+| [AssetFeed Reranker](https://assetfeed.com/models/reranker?utm_source=outerspacee-free-ai-apis&utm_medium=listing) | Ranks texts by relevance to a query | Free accounts get 100 credits a month | `apiKey` | [Docs](https://assetfeed.com/models/reranker/api?utm_source=outerspacee-free-ai-apis&utm_medium=listing) |
 | [Tavily](https://tavily.com) | Search API for AI agents | 1,000 searches/month | `apiKey` | [Docs](https://docs.tavily.com) |
 | [Exa](https://exa.ai) | AI-native search API | $10 free credits/month (~2,500 Lite searches) | `apiKey` | [Docs](https://exa.ai/docs) |
 | [Brave Search API](https://brave.com/search/api/) | Privacy-focused search | $5 free credits/month (~1,000 queries); card required for verification | `apiKey` | [Docs](https://api.search.brave.com/app/documentation/) |
