@@ -209,6 +209,7 @@ If this saves you money, a star helps other people find it.
 | [Serper](https://serper.dev) | Google search results API | 2,500 free queries once, no card | `apiKey` | [Docs](https://serper.dev/playground) |
 | [LangSearch](https://langsearch.com) | Web search API for AI agents | Free plan with all features, daily token allowance | `apiKey` | [Docs](https://docs.langsearch.com) |
 | [Linkup](https://www.linkup.so) | Web search and page fetch API for AI | 4,000 free queries | `apiKey` | [Docs](https://docs.linkup.so) |
+| [Keenable](https://keenable.ai) | Web search and page fetch API for AI agents, with SDKs, a CLI and an MCP server | 100K requests/month, no card | `apiKey` | [Docs](https://docs.keenable.ai) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
