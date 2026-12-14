@@ -211,6 +211,7 @@ If this saves you money, a star helps other people find it.
 | [Linkup](https://www.linkup.so) | Web search and page fetch API for AI | 4,000 free queries | `apiKey` | [Docs](https://docs.linkup.so) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
+| [Health Vietnam Medical Search & MCP](https://healthvietnam.com/en/ai-agent) | Hybrid 8-language evidence-based medical search, knowledge graph & 13 deterministic clinical calculators (WHO-APAC BMI, eGFR, FIB-4, HbA1c) | Free public read-only, no card | `None` | [Docs](https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp) |
 
 <a name="moderation--safety"></a>
 <img src="assets/sections/moderation--safety.svg" alt="Moderation / Safety" width="100%">
