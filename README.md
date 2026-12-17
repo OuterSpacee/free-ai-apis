@@ -136,6 +136,7 @@ If this saves you money, a star helps other people find it.
 |-----|-------------|-----------|------|------|
 | [Kling AI](https://kling.ai) | High-quality video gen | Free daily credits | `apiKey` | [Docs](https://kling.ai/dev) |
 | [Hugging Face](https://huggingface.co) | Open-source video models | Pay-as-you-go credits (PRO includes $2/month) | `apiKey` | [Docs](https://huggingface.co/docs/api-inference) |
+| [Magic Hour](https://magichour.ai/api) | AI video, image & audio API | Free tier with starter credits (no card required) | `apiKey` | [Docs](https://docs.magichour.ai/api-reference/overview) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
