@@ -50,6 +50,7 @@ If this saves you money, a star helps other people find it.
 | [NVIDIA NIM](https://build.nvidia.com) | Hosted Llama, DeepSeek, Qwen, Nemotron and more, OpenAI-compatible | Free prototyping access via NVIDIA Developer Program, rate limited | `apiKey` | [Docs](https://docs.api.nvidia.com) |
 | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) | Serverless open-source LLMs, image and speech models | 10,000 Neurons/day free | `apiKey` | [Docs](https://developers.cloudflare.com/workers-ai/) |
 | [Z.ai (Zhipu)](https://z.ai) | GLM models via API | GLM-4.7-Flash, GLM-4.5-Flash and GLM-4.6V-Flash are free | `apiKey` | [Docs](https://docs.z.ai) |
+| [Vaaya](https://vaaya.ai/free-llm-api?utm_source=github&utm_medium=list&utm_campaign=free-llm-api&utm_content=outerspacee) | OpenAI-compatible: GPT-OSS 120B, DeepSeek V4 Flash (1M context), Gemma 4 26B, GPT-OSS 20B | 200K tokens/day and 30 req/min per account, no card; one key per GitHub account 90+ days old | `apiKey` | [Docs](https://vaaya.ai/free-llm-api) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
@@ -80,6 +81,7 @@ If this saves you money, a star helps other people find it.
 | [SpeechBrain](https://speechbrain.github.io) | Open-source speech toolkit | Unlimited (local) | `None` | [Docs](https://speechbrain.github.io) |
 | [Speechmatics](https://www.speechmatics.com) | Transcription in 55+ languages | $100 free credits on signup | `apiKey` | [Docs](https://docs.speechmatics.com) |
 | [Gladia](https://www.gladia.io) | Async and real-time transcription | €50 free credits for new accounts, valid one year | `apiKey` | [Docs](https://docs.gladia.io) |
+| [Vaaya](https://vaaya.ai/free-speech-to-text-api?utm_source=github&utm_medium=list&utm_campaign=free-llm-api&utm_content=outerspacee) | Whisper Large v3 Turbo on an OpenAI-compatible `/audio/transcriptions` | 30 min of audio/day, no card | `apiKey` | [Docs](https://vaaya.ai/free-speech-to-text-api) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
@@ -96,6 +98,7 @@ If this saves you money, a star helps other people find it.
 | [Piper (Local)](https://github.com/OHF-Voice/piper1-gpl) | Fast local TTS | Unlimited (local) | `None` | [Docs](https://github.com/OHF-Voice/piper1-gpl) |
 | [Bark (Local)](https://github.com/suno-ai/bark) | Multilingual TTS | Unlimited (local) | `None` | [Docs](https://github.com/suno-ai/bark) |
 | [Unreal Speech](https://unrealspeech.com) | Text-to-speech API with natural voices | Free plan: 250K characters | `apiKey` | [Docs](https://docs.unrealspeech.com/reference/getting-started-with-our-api) |
+| [Vaaya](https://vaaya.ai/free-text-to-speech-api?utm_source=github&utm_medium=list&utm_campaign=free-llm-api&utm_content=outerspacee) | Kokoro 82M, 54 voices incl. Hindi, on an OpenAI-compatible `/audio/speech` | 5,000 characters/day, no card | `apiKey` | [Docs](https://vaaya.ai/free-text-to-speech-api) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
@@ -112,6 +115,7 @@ If this saves you money, a star helps other people find it.
 | [Nomic](https://nomic.ai) | Open-source embeddings | Free API tier | `apiKey` | [Docs](https://docs.nomic.ai) |
 | [Mixedbread](https://www.mixedbread.com) | Embeddings and rerankers | $5 one-time credits, no card | `apiKey` | [Docs](https://www.mixedbread.com/docs) |
 | [Ollama](https://ollama.com) | Local embedding models | Unlimited (local) | `None` | [Docs](https://github.com/ollama/ollama/blob/main/docs/api.md) |
+| [Vaaya](https://vaaya.ai/free-llm-api?utm_source=github&utm_medium=list&utm_campaign=free-llm-api&utm_content=outerspacee) | Qwen3 Embedding 8B (multilingual) on an OpenAI-compatible `/embeddings` | 1M tokens/day, no card | `apiKey` | [Docs](https://vaaya.ai/free-llm-api) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
