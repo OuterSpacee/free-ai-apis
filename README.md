@@ -78,7 +78,7 @@ If this saves you money, a star helps other people find it.
 | [Whisper (Local)](https://github.com/openai/whisper) | Self-hosted Whisper | Unlimited (local) | `None` | [Docs](https://github.com/openai/whisper) |
 | [Vosk](https://alphacephei.com/vosk/) | Offline speech recognition | Unlimited (local) | `None` | [Docs](https://alphacephei.com/vosk/server) |
 | [SpeechBrain](https://speechbrain.github.io) | Open-source speech toolkit | Unlimited (local) | `None` | [Docs](https://speechbrain.github.io) |
-| [Speechmatics](https://www.speechmatics.com) | Transcription in 55+ languages | $100 free credits on signup | `apiKey` | [Docs](https://docs.speechmatics.com) |
+| [Speechmatics](https://www.speechmatics.com) | Transcription in 55+ languages | $1,000 free credits on signup | `apiKey` | [Docs](https://docs.speechmatics.com) |
 | [Gladia](https://www.gladia.io) | Async and real-time transcription | €50 free credits for new accounts, valid one year | `apiKey` | [Docs](https://docs.gladia.io) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
@@ -175,7 +175,7 @@ If this saves you money, a star helps other people find it.
 | [Unstructured](https://unstructured.io) | Document parsing | Free API tier | `apiKey` | [Docs](https://docs.unstructured.io) |
 | [LlamaParse](https://www.llamaindex.ai/llamaparse) | Document parsing for LLMs | 10K credits/month | `apiKey` | [Docs](https://docs.cloud.llamaindex.ai) |
 | [Jina Reader](https://jina.ai/reader/) | Convert any URL to LLM-ready text | Free without a key (20 req/min); higher limits with a free key | `None` | [Docs](https://jina.ai/reader/) |
-| [Spork](https://spork.run) | URL-to-Markdown, JSON extraction, screenshots, HTML-to-PDF, audio & media API + OAuth 2.1 MCP | 100 free credits on signup (no card) + keyless `/v1/try` sandbox | `apiKey` | [Docs](https://spork.run/docs) |
+| [Spork](https://spork.run) | URL-to-Markdown, JSON extraction, screenshots, HTML-to-PDF, audio & media API + OAuth 2.1 MCP | 1,000 free credits on signup (no card) + keyless `/v1/try` sandbox | `apiKey` | [Docs](https://spork.run/docs) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
