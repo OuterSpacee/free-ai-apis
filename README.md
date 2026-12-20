@@ -175,6 +175,7 @@ If this saves you money, a star helps other people find it.
 | [Unstructured](https://unstructured.io) | Document parsing | Free API tier | `apiKey` | [Docs](https://docs.unstructured.io) |
 | [LlamaParse](https://www.llamaindex.ai/llamaparse) | Document parsing for LLMs | 10K credits/month | `apiKey` | [Docs](https://docs.cloud.llamaindex.ai) |
 | [Jina Reader](https://jina.ai/reader/) | Convert any URL to LLM-ready text | Free without a key (20 req/min); higher limits with a free key | `None` | [Docs](https://jina.ai/reader/) |
+| [Spork](https://spork.run) | URL-to-Markdown, JSON extraction, screenshots, HTML-to-PDF, audio & media API + OAuth 2.1 MCP | 100 free credits on signup (no card) + keyless `/v1/try` sandbox | `apiKey` | [Docs](https://spork.run/docs) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
