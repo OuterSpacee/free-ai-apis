@@ -10,7 +10,7 @@
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/OuterSpacee/free-ai-apis?style=flat&color=3FB950&label=stars) ![Last updated](https://img.shields.io/github/last-commit/OuterSpacee/free-ai-apis?style=flat&color=8B949E&label=last%20updated) ![APIs listed](https://img.shields.io/badge/APIs-100+-3FB950?style=flat)
 
-**[Browse the categories](#contents)** · **[Submit an API](../../issues/new)** · **[Contributing guide](CONTRIBUTING.md)**
+**[Browse the categories](#contents)** · **[Submit an API](../../issues/new/choose)** · **[Contributing guide](CONTRIBUTING.md)**
 
 Auth column: `apiKey` free key &nbsp;·&nbsp; `None` no sign-up &nbsp;·&nbsp; `OAuth` account login
 
