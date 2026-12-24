@@ -44,6 +44,7 @@ If this saves you money, a star helps other people find it.
 | [Ollama](https://ollama.com) | Run LLMs locally | Unlimited (local) | `None` | [Docs](https://github.com/ollama/ollama/blob/main/docs/api.md) |
 | [LM Studio](https://lmstudio.ai) | Local model server | Unlimited (local) | `None` | [Docs](https://lmstudio.ai/docs) |
 | [Puter](https://puter.com) | Free LLM API in browser | Free for developers, no API key; each user signs in with a Puter account (free monthly allowance) | `None` | [Docs](https://developer.puter.com/tutorials/free-llm-api/) |
+| [Wireseal](https://wireseal.dev) | Open-source verified free AI gateway (OpenAI, Anthropic, Responses, MCP, Decisions & multimodal) with 1-click OAuth failover, RAM-only `:redact` secret scrubbing & Ed25519 receipts | Recurring zero-card free pools + 0% BYOK markup | `apiKey` | [Docs](https://wireseal.dev/developers) |
 | [SambaNova](https://sambanova.ai) | Fast inference platform | Free tier without a payment method (rate limited per model, see docs) | `apiKey` | [Docs](https://docs.sambanova.ai) |
 | [Novita AI](https://novita.ai) | LLM and image APIs | $0.50 free credits | `apiKey` | [Docs](https://docs.novita.ai/guides/introduction) |
 | [Kado](https://kado.so) | OpenAI-compatible, ad-supported LLM gateway for consumer apps (needs an end-user ID per request) | $0 tier, no card: per-user daily limits, ads shown to your users | `apiKey` | [Docs](https://kado.so/docs) |
