@@ -222,6 +222,7 @@ If this saves you money, a star helps other people find it.
 | [Sightengine](https://sightengine.com) | Image, video and text moderation | 2,000 operations/month (500/day) | `apiKey` | [Docs](https://sightengine.com/docs) |
 | [Hugging Face](https://huggingface.co) | Toxicity/sentiment models | Pay-as-you-go credits (PRO includes $2/month) | `apiKey` | [Docs](https://huggingface.co/docs/api-inference) |
 | [LLM Guard (Local)](https://github.com/protectai/llm-guard) | LLM input/output security | Unlimited (local) | `None` | [Docs](https://protectai.github.io/llm-guard/) |
+| [AI SlopSquat & OSV Guard API](https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp) | AI coding supply-chain safety API checking npm/PyPI slopsquatting, OSV CVEs & copyleft licenses | 20 free daily calls, no credit card | `None` | [Docs](https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp#readme) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
