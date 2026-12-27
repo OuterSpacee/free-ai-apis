@@ -175,6 +175,7 @@ If this saves you money, a star helps other people find it.
 | [Unstructured](https://unstructured.io) | Document parsing | Free API tier | `apiKey` | [Docs](https://docs.unstructured.io) |
 | [LlamaParse](https://www.llamaindex.ai/llamaparse) | Document parsing for LLMs | 10K credits/month | `apiKey` | [Docs](https://docs.cloud.llamaindex.ai) |
 | [Jina Reader](https://jina.ai/reader/) | Convert any URL to LLM-ready text | Free without a key (20 req/min); higher limits with a free key | `None` | [Docs](https://jina.ai/reader/) |
+| [Inola Decider](https://inola.ai) | Answers questions about a document, with a probability for each answer | 30,000 documents/month in batch, 15,000 real-time | `apiKey` | [Docs](https://inola.ai/docs/models/decider/) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
