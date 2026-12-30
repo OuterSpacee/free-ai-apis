@@ -20,7 +20,7 @@ Auth column: `apiKey` free key &nbsp;·&nbsp; `None` no sign-up &nbsp;·&nbsp; `
 
 | Area | Categories |
 |---|---|
-| **Text and code** | [LLM / Text Generation](#llm--text-generation) `16` · [Code Generation](#code-generation) `5` · [Summarization / Extraction](#summarization--extraction) `7` · [Translation](#translation) `5` · [Embeddings](#embeddings) `8` |
+| **Text and code** | [LLM / Text Generation](#llm--text-generation) `18` · [Code Generation](#code-generation) `5` · [Summarization / Extraction](#summarization--extraction) `7` · [Translation](#translation) `5` · [Embeddings](#embeddings) `8` |
 | **Images and video** | [Image Generation](#image-generation) `5` · [Image Recognition / Vision](#image-recognition--vision) `6` · [Video Generation](#video-generation) `2` |
 | **Audio** | [Speech-to-Text](#speech-to-text) `9` · [Text-to-Speech](#text-to-speech) `8` · [Music / Audio Generation](#music--audio-generation) `3` |
 | **Platforms and safety** | [Search / RAG](#search--rag) `14` · [Model Hosting / Inference](#model-hosting--inference) `6` · [Multi-Modal Aggregators](#multi-modal-aggregators) `3` · [Moderation / Safety](#moderation--safety) `4` |
@@ -50,6 +50,8 @@ If this saves you money, a star helps other people find it.
 | [NVIDIA NIM](https://build.nvidia.com) | Hosted Llama, DeepSeek, Qwen, Nemotron and more, OpenAI-compatible | Free prototyping access via NVIDIA Developer Program, rate limited | `apiKey` | [Docs](https://docs.api.nvidia.com) |
 | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) | Serverless open-source LLMs, image and speech models | 10,000 Neurons/day free | `apiKey` | [Docs](https://developers.cloudflare.com/workers-ai/) |
 | [Z.ai (Zhipu)](https://z.ai) | GLM models via API | GLM-4.7-Flash, GLM-4.5-Flash and GLM-4.6V-Flash are free | `apiKey` | [Docs](https://docs.z.ai) |
+| [SiliconFlow](https://siliconflow.cn) | Serverless inference for text, embedding, image and speech models, OpenAI-compatible | Free (¥0) models on siliconflow.cn, e.g. GLM-Z1-9B, Hunyuan-MT-7B, bge-m3, Kolors; phone and real-name verification, no card (global site offers $1 starter credit only) | `apiKey` | [Docs](https://docs.siliconflow.cn) |
+| [AI Horde](https://aihorde.net) | Crowdsourced open-source LLMs (text, image and speech) | Free, no card and no signup; anonymous key `0000000000` gets low priority, free kudos raise priority | `apiKey` | [Docs](https://aihorde.net/api/) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
