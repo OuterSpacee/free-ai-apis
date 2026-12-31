@@ -50,6 +50,7 @@ If this saves you money, a star helps other people find it.
 | [NVIDIA NIM](https://build.nvidia.com) | Hosted Llama, DeepSeek, Qwen, Nemotron and more, OpenAI-compatible | Free prototyping access via NVIDIA Developer Program, rate limited | `apiKey` | [Docs](https://docs.api.nvidia.com) |
 | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) | Serverless open-source LLMs, image and speech models | 10,000 Neurons/day free | `apiKey` | [Docs](https://developers.cloudflare.com/workers-ai/) |
 | [Z.ai (Zhipu)](https://z.ai) | GLM models via API | GLM-4.7-Flash, GLM-4.5-Flash and GLM-4.6V-Flash are free | `apiKey` | [Docs](https://docs.z.ai) |
+| [NexRoute](https://nexroute.run) | OpenAI-compatible gateway (27 models: chat, embeddings, image, speech) | Free tier, no card: granite-4.0-h-micro, 100K tokens / 200 req/day, forever free by e-mail (no Telegram or KYC) | `apiKey` | [Docs](https://nexroute.run/docs) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
