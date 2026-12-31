@@ -50,6 +50,7 @@ If this saves you money, a star helps other people find it.
 | [NVIDIA NIM](https://build.nvidia.com) | Hosted Llama, DeepSeek, Qwen, Nemotron and more, OpenAI-compatible | Free prototyping access via NVIDIA Developer Program, rate limited | `apiKey` | [Docs](https://docs.api.nvidia.com) |
 | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) | Serverless open-source LLMs, image and speech models | 10,000 Neurons/day free | `apiKey` | [Docs](https://developers.cloudflare.com/workers-ai/) |
 | [Z.ai (Zhipu)](https://z.ai) | GLM models via API | GLM-4.7-Flash, GLM-4.5-Flash and GLM-4.6V-Flash are free | `apiKey` | [Docs](https://docs.z.ai) |
+| [Arka API](https://arka.builditomi.com/keys) | Chat completions API for arka-1.3-max: 262,144-token context, text, image and speech input, tool calling, JSON mode, streaming | 1,000,000 tokens once per account, no card, does not renew | `apiKey` | [Docs](https://arka.builditomi.com/docs) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
