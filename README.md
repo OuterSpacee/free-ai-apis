@@ -51,6 +51,8 @@ If this saves you money, a star helps other people find it.
 | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) | Serverless open-source LLMs, image and speech models | 10,000 Neurons/day free | `apiKey` | [Docs](https://developers.cloudflare.com/workers-ai/) |
 | [Z.ai (Zhipu)](https://z.ai) | GLM models via API | GLM-4.7-Flash, GLM-4.5-Flash and GLM-4.6V-Flash are free | `apiKey` | [Docs](https://docs.z.ai) |
 
+| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat assistant by Seb AI Inc, no sign-up needed; SebImage image generation, API and Seb AI Studio. All models trained by Seb AI Inc. | Free models S1 Mini/S1/S1 Pro/S2/Coder/S3; premium S4/S4.1 | `None` | [Docs](https://sebaioffical.lovable.app) 
+
 <p align="right"><a href="#contents">Back to top</a></p>
 
 <a name="image-generation"></a>
