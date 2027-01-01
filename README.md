@@ -210,6 +210,7 @@ If this saves you money, a star helps other people find it.
 | [LangSearch](https://langsearch.com) | Web search API for AI agents | Free plan with all features, daily token allowance | `apiKey` | [Docs](https://docs.langsearch.com) |
 | [Linkup](https://www.linkup.so) | Web search and page fetch API for AI | 4,000 free queries | `apiKey` | [Docs](https://docs.linkup.so) |
 | [Keenable](https://keenable.ai) | Web search and page fetch API for AI agents, with SDKs, a CLI and an MCP server | 100K requests/month, no card | `apiKey` | [Docs](https://docs.keenable.ai) |
+| [Sumlator](https://sumlator.com) | Web tech stack, raw HTML/header search, security audit, and 126.1M backlink API for AI agents, with CLI and 20-tool MCP server | 100% free, no login or card required | `None` | [Docs](https://sumlator.com/developers) |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
